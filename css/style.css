@@ -652,7 +652,7 @@ letter-spacing: 0px;
 position: absolute;
 top: 13px;
 left:13px;
-background-color: #343D4E;
+background-color: #f32a06;
 opacity: 0.6;
 border-bottom: 2px solid #282F3B;
 font-weight: bold;
@@ -1033,23 +1033,31 @@ color: #817d81;
 }
 #sli2
 {
-	background-color: #0dddff;	
+	background-color: #4edbf0;	
 }
 #sli3
 {
-	background-color: #2ECC71;	
+	background-color: #06d8f8;	
 }
 #sli4
 {
-	background-color: #F06292;	
+	background-color: #e895b1;	
 }
 #sli5
 {
-	background-color: #F1C40F;	
+	background-color: #F06292;	
 }
 #sli6
 {
-	background-color: #4EF0BD;	
+	background-color: #f00c58;	
+}
+#sli7
+{
+	background-color: #bdf5e3;	
+}
+#sli8
+{
+	background-color: #55efbf;	
 }
 .devider
 {
